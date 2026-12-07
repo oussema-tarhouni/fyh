@@ -114,11 +114,11 @@
       <div class="team-card"><img src="<?= BASE ?>/assets/team/ameur.jpeg" alt="Ameur" /><b>Ameur</b><span data-i18n="team.coach">Coach</span></div>
       <div class="team-card"><img src="<?= BASE ?>/assets/team/Mouhamed.jpeg" alt="Mouhamed" /><b>Mouhamed</b><span data-i18n="team.coach">Coach</span></div>
       <div class="team-card"><img src="<?= BASE ?>/assets/team/fedi.jpeg" alt="Fedi" /><b>Fedi</b><span data-i18n="team.coach">Coach</span></div>
-      <div class="team-card"><img src="<?= BASE ?>/assets/team/nourane.jpeg" alt="Nourane" /><b>Nourane</b><span data-i18n="team.coach">Coach</span></div>
+      <div class="team-card"><img src="<?= BASE ?>/assets/team/selim.jpeg" alt="Salem" /><b>Salem</b><span data-i18n="team.coach">Coach</span></div>
       <div class="team-card"><img src="<?= BASE ?>/assets/team/rami.jpeg" alt="Rami" /><b>Rami</b><span data-i18n="team.coach">Coach</span></div>
-      <div class="team-card"><img src="<?= BASE ?>/assets/team/sourour.jpeg" alt="Sourour" /><b>Sourour</b><span data-i18n="team.coach">Coach</span></div>
       <div class="team-card"><img src="<?= BASE ?>/assets/team/ranim.jpeg" alt="Ranim" /><b>Ranim</b><span data-i18n="team.coach">Coach</span></div>
-      <div class="team-card"><img src="<?= BASE ?>/assets/team/samia.jpeg" alt="Ranim" /><b>Samia</b><span data-i18n="team.coach">Coach</span></div>
+      <div class="team-card"><img src="<?= BASE ?>/assets/team/samia.jpeg" alt="Samia" /><b>Samia</b><span data-i18n="team.coach">Coach</span></div>
+      <div class="team-card"><img src="<?= BASE ?>/assets/team/nourane.jpeg" alt="Nourane" /><b>Nourane</b><span data-i18n="team.coach">Coach</span></div>
     </div>
   </div>
 </section>
